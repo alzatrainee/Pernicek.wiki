@@ -36,7 +36,8 @@ Další požadavky.
 * Eshop nesmí vybočovat od zaběhnutých standardů pro eshopy. Není tedy žádoucí snažit se vymyslet převratnou variantu eshopu (kulatá varianta ... etc.), ale použít standardní komponenty. (Výpis, detail ... etc.)
 
 # Analýza
-DOPLNIT
+Ve fázi analýzy se převádí business požadavky od zadavatele do ucelené formy v podobě UML diagramů. Objekty/Entity vytvořené ve fázi analýzy by měli být nezávislé na použitých technologiích. Jedná se tedy o návrh z pohledu analytika, rozpad dopadů na integraci s okolím a definováních základních entit pro splnění požadavků. 
+## Header
 # Návrh
 DOPLNIT
 # Implementace
