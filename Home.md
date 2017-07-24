@@ -4,8 +4,8 @@ Tento dokument slouží jako dokumentace k projektu "IT Trainee". Je zde popsán
 
 ##### Table of Contents  
 [Headers](#headers)  
-[Emphasis](#emphasis)  
-...snip...    
+[Emphasis](#emphasis)
+https://github.com/alzatrainee/Pernicek/wiki#po%C5%BEadavky
 <a name="headers"/>
 ## Headers
 
