@@ -1,6 +1,6 @@
 - [Home](#home)
 - [Úvod](#-vod)
-- [Požadavky](#po-adavky)
+- [Požadavky](https://github.com/alzatrainee/Pernicek/wiki#po%C5%BEadavky)
   * [FURPS+](#furps-)
 - [Analýza](#anal-za)
   * [Třívrstvá a modulární architektura](#t--vrstv--a-modul-rn--architektura)
