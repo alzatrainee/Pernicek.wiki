@@ -4,7 +4,7 @@ Relevantni informace získáváme z databáze pomoci Entity Frameworku.
 
 Modul mimo katalog zobrazuje banner, kde můžou být reklamy nebo promo akce.
 
-Dále modul zobrazí katalog samotny s relevantními informacemi. Mezi relevantní informace patří:
+Dále modul zobrazí katalog samotný s relevantními informacemi. Mezi relevantní informace patří:
 
 - název produktu
 - popis produktu
