@@ -9,4 +9,5 @@
   * [Pernicek.Module](https://github.com/alzatrainee/Pernicek/wiki/N%C3%A1vrh#pernicekmodule)
     + [Úvod](https://github.com/alzatrainee/Pernicek/wiki/Pernicek.Module-details)
     + [User](https://github.com/alzatrainee/Pernicek/wiki/User-module)
+    + [Catalog](https://github.com/alzatrainee/Pernicek/wiki/Catalog-Module)
 - [Implementace](https://github.com/alzatrainee/Pernicek/wiki/Implementace)
