@@ -2,7 +2,7 @@
 - [Úvod](https://github.com/alzatrainee/Pernicek/wiki#%C3%9Avod)
 - [Požadavky](https://github.com/alzatrainee/Pernicek/wiki/Po%C5%BEadavky)
   * [FURPS+](https://github.com/alzatrainee/Pernicek/wiki#furps)
-- [Analýza](https://github.com/alzatrainee/Pernicek/wiki#anal%C3%BDza)
+- [Analýza](https://github.com/alzatrainee/Pernicek/wiki/Anal%C3%BDza)
   * [Třívrstvá a modulární architektura](https://github.com/alzatrainee/Pernicek/wiki#t%C5%99%C3%ADvrstv%C3%A1-a-modul%C3%A1rn%C3%AD-architektura)
 - [Návrh](https://github.com/alzatrainee/Pernicek/wiki#n%C3%A1vrh)
   * [Definované technologie](https://github.com/alzatrainee/Pernicek/wiki#definovan%C3%A9-technologie)
