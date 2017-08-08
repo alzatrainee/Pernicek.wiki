@@ -1,0 +1,2 @@
+Jedním z požadavků je snadná rozšiřitelnost a z toho důvodu byla zvolena modulární architektura. Ta je v těchto případech realizována stejně jako to dělá Microsoft se svými knihovnami. Jsou zde využity prvky jako MiddlewareExtension a ServiceExtension. Tyto soubory se pak postarají o to, že v defaultním souboru Startup.cs v jakémkoliv webovém projektu je možné, po nareferencování knihoven, jednotlivé moduly jednoduše nalinkovat.
+
