@@ -1,4 +1,3 @@
-# Analýza
 Ve fázi analýzy se převádí business požadavky od zadavatele do ucelené formy v podobě UML diagramů. Objekty/Entity vytvořené ve fázi analýzy by měly být nezávislé na použitých technologiích. Jedná se tedy o návrh z pohledu analytika, rozpad dopadů na integraci s okolím a definování základních entit pro splnění požadavků. 
 
 ## Třívrstvá a modulární architektura
