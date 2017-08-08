@@ -6,12 +6,12 @@ Požadavky na funkcionalitu.
 2. Odhlašování uživatelů
 3. Změna údajů uživatele
 
-Usability
+###Usability
 
-Požadavky na použitelnost.
->Jedná se o základní eshop, takže hlavním požadavkem je jednoduchost používání. Z pohledu architektury je požadováno, aby bylo řešení snadno rozšiřitelné, jelikož se plánuje v budoucnu eshop rozšířit o další funkčnosti.
+> Požadavky na použitelnost.
+Jedná se o základní eshop, takže hlavním požadavkem je jednoduchost používání. Z pohledu architektury je požadováno, aby bylo řešení snadno rozšiřitelné, jelikož se plánuje v budoucnu eshop rozšířit o další funkčnosti.
 
-Reliability
+###Reliability
 
 Požadavky na spolehlivost.
 * Eshop musí splňovat požadavky na dostupnost SLA 99.5%.
