@@ -2,9 +2,9 @@
 Functionality
 
 Požadavky na funkcionalitu.
-* Přihlašování uživatelů
-* Odhlašování uživatelů
-* Změna údajů uživatele
+1. Přihlašování uživatelů
+2. Odhlašování uživatelů
+3. Změna údajů uživatele
 
 Usability
 
