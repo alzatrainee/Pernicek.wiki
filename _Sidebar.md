@@ -10,4 +10,4 @@
   * [Pernicek.Module](https://github.com/alzatrainee/Pernicek/wiki/N%C3%A1vrh#pernicekmodule)
     + [Úvod](https://github.com/alzatrainee/Pernicek/wiki/Pernicek.Module-details)
     + [User](https://github.com/alzatrainee/Pernicek/wiki/Pernicek.Module-Details#user)
-- [Implementace](https://github.com/alzatrainee/Pernicek/wiki#implementace)
+- [Implementace](https://github.com/alzatrainee/Pernicek/wiki/Implementace)
