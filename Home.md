@@ -2,39 +2,6 @@
 # Úvod
 Tento dokument slouží jako dokumentace k projektu "IT Trainee". Je zde popsán business problém a zároveň návrh a architektura řešení. Dokument je rozdělen do několika kapitol, podle standardního procesu vývoje, kdy se na začátku projektu shromáždí požadavky od zadavatele (referenta) a rozdělí se podle FURPS+. Následně se požadavky předají analytikovi, který povede technologicky nezávislou analýzu „High-level“ pohled na dané řešení, zjistí integrační dopady a navrhne rozdělení aplikace do logických celků z pohledu business problému. Následně si analýzu převezme software architekt, který zajistí rozpad analýzy do jednotlivých celků, stanoví hlavní rozdělení aplikace z pohledu technologií a určí pomocí kterých technologiích (pokud nebylo zadáno již v požadavcích) se bude projekt realizovat. Následně jsou popsány implementační kroky a případně popsány nestandardní způsoby implementace. Nakonec bude popsán krok testování a nasazení.
 
-# Požadavky
-## FURPS+
-Functionality
-
-Požadavky na funkcionalitu.
-* Přihlašování uživatelů
-* Odhlašování uživatelů
-* Změna údajů uživatele
-
-Usability
-
-Požadavky na použitelnost.
-* Jedná se o základní eshop, takže hlavním požadavkem je jednoduchost používání. Z pohledu architektury je požadováno, aby bylo řešení snadno rozšiřitelné, jelikož se plánuje v budoucnu eshop rozšířit o další funkčnosti.
-
-Reliability
-
-Požadavky na spolehlivost.
-* Eshop musí splňovat požadavky na dostupnost SLA 99.5%.
-
-Performance
-
-Požadavky na výkon.
-* Eshop musí být schopen odbavit alespoň 10 klientů najednou.
-
-Supportability
-
-Požadavky na spravovatelnost.
-* Eshop nemusí být lehce spravovatelný, není tedy zapotřebí žádný admin modul.
-
-Plus
-
-Další požadavky.
-* Eshop nesmí vybočovat od zaběhnutých standardů pro eshopy. Není tedy žádoucí snažit se vymyslet převratnou variantu eshopu (kulatá varianta atd.), ale použít standardní komponenty. (Výpis, detail atd.)
 
 # Analýza
 Ve fázi analýzy se převádí business požadavky od zadavatele do ucelené formy v podobě UML diagramů. Objekty/Entity vytvořené ve fázi analýzy by měly být nezávislé na použitých technologiích. Jedná se tedy o návrh z pohledu analytika, rozpad dopadů na integraci s okolím a definování základních entit pro splnění požadavků. 
