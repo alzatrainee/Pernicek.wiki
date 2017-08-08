@@ -2,13 +2,6 @@
 # Úvod
 Tento dokument slouží jako dokumentace k projektu "IT Trainee". Je zde popsán business problém a zároveň návrh a architektura řešení. Dokument je rozdělen do několika kapitol, podle standardního procesu vývoje, kdy se na začátku projektu shromáždí požadavky od zadavatele (referenta) a rozdělí se podle FURPS+. Následně se požadavky předají analytikovi, který povede technologicky nezávislou analýzu „High-level“ pohled na dané řešení, zjistí integrační dopady a navrhne rozdělení aplikace do logických celků z pohledu business problému. Následně si analýzu převezme software architekt, který zajistí rozpad analýzy do jednotlivých celků, stanoví hlavní rozdělení aplikace z pohledu technologií a určí pomocí kterých technologiích (pokud nebylo zadáno již v požadavcích) se bude projekt realizovat. Následně jsou popsány implementační kroky a případně popsány nestandardní způsoby implementace. Nakonec bude popsán krok testování a nasazení.
 
-
-# Analýza
-Ve fázi analýzy se převádí business požadavky od zadavatele do ucelené formy v podobě UML diagramů. Objekty/Entity vytvořené ve fázi analýzy by měly být nezávislé na použitých technologiích. Jedná se tedy o návrh z pohledu analytika, rozpad dopadů na integraci s okolím a definování základních entit pro splnění požadavků. 
-
-## Třívrstvá a modulární architektura
-Aplikace bude rozdělena dle třívrstvé architektury. **Prezentační vrstva**, která bude obsahovat webové projekty potřebné pro splnění požadavků. Webová aplikace bude zastupovat Web pro uživatele. Business vrstva bude obsahovat aplikační logiku a databázová vrstva bude zajišťovat přístup k datům. Abychom splnili požadavek na snadnou rozšiřitelnost, identifikujeme hlavní rozdělení entit a tyto entity pak přiřadíme do jednotlivých modulů. Pro tento projekt je rozdělení následující: první skupinou jsou objekty vztahující se k produktu. Typicky obrázky produktu, přiřazení do kategorií a ostatní. Všechny tyto objekty přiřadíme do modulu „Catalog“. Jelikož k uživatelům chceme evidovat ještě další vlastnosti, potřebujeme také modul „UserProfile“, ve kterém tyto dotatečné informace k uživateli budeme evidovat. Posledním modulem jsou „Configuration“, ve kterém jsou uloženy všechny potřebné konfigurace, ke splnění požadavků zadavatele. 
-
 # Návrh
 Ve fázi designu se přebírají návrhy z předchozí fáze a doplňují se konkrétní parametry pro zvolené technologie (datové typy, typy objektů, návrhové vzory … atd.). Jedná se tedy o návrh z pohledu Software Architect (SA). 
 ## Definované technologie
