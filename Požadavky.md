@@ -1,4 +1,3 @@
-# Požadavky
 ## FURPS+
 Functionality
 
