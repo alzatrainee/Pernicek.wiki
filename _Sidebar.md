@@ -1,5 +1,4 @@
 - [Home](https://github.com/alzatrainee/Pernicek/wiki#home)
-- [Úvod](https://github.com/alzatrainee/Pernicek/wiki#%C3%9Avod)
 - [Požadavky](https://github.com/alzatrainee/Pernicek/wiki/Po%C5%BEadavky)
   * [FURPS+](https://github.com/alzatrainee/Pernicek/wiki/Po%C5%BEadavky#furps)
 - [Analýza](https://github.com/alzatrainee/Pernicek/wiki/Anal%C3%BDza)
