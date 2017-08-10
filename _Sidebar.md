@@ -8,3 +8,4 @@
     + [User](https://github.com/alzatrainee/Pernicek/wiki/User-module)
     + [Catalog](https://github.com/alzatrainee/Pernicek/wiki/Catalog-Module)
 - [Implementace](https://github.com/alzatrainee/Pernicek/wiki/Implementace)
+  * [Catalog LoadMore](https://github.com/alzatrainee/Pernicek/wiki/Catalog-LoadMore)
