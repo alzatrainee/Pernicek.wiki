@@ -1,0 +1,1 @@
+Modul funguje tak, že na `View` posíláme produkty po kouscích. Nepoužíváme větvěné `foreach` cykly na produkty samotné, ale na `bootstrap` a vnitřní cyklus na vypisování produktů.
