@@ -1,10 +1,10 @@
 Tento modul slouží k zobrazování zboží katalogu.
 
-Relevantní informace získáváme z databáze pomoci Entity Frameworku.
+Relevantní informace získáváme z databáze pomocí Entity Frameworku.
 
 Modul mimo katalog zobrazuje banner, kde můžou být reklamy nebo promo akce.
 
-Dále modul zobrazí katalog samotný s relevantními informacemi. Mezi relevantní informace patří:
+Dále modul zobrazuje katalog samotný s relevantními informacemi. Mezi relevantní informace patří:
 
 - název produktu
 - popis produktu
@@ -21,7 +21,7 @@ Každý produkt bude mít i několik funkcí:
 
 Funkce katalogu:
 
-- next/back tlačítka - další/předchozí seznam zboží
+- Load More - tlačítko zobrazí další sadu zboží
 
 Katalog má ještě možnost filtrovat zobrazované zboží podle:
 
