@@ -7,6 +7,7 @@
   * [Pernicek.Module](https://github.com/alzatrainee/Pernicek/wiki/Pernicek-Module)
     + [User](https://github.com/alzatrainee/Pernicek/wiki/User-module)
     + [Catalog](https://github.com/alzatrainee/Pernicek/wiki/Catalog-Module)
+    + [Search](https://github.com/alzatrainee/eshop1/wiki/Search)
 - [Implementace](https://github.com/alzatrainee/Pernicek/wiki/Implementace)
   * Catalog
     + [LoadMore](https://github.com/alzatrainee/Pernicek/wiki/Catalog-LoadMore)
