@@ -27,6 +27,8 @@ Katalog má ještě možnost filtrovat zobrazované zboží podle:
 
 - ceny
 
+- velikosti
+
 - druhu oblečení
 
 - výrobce
