@@ -1,6 +1,6 @@
 Tento modul slouží k zobrazování zboží katalogu.
 
-Relevantni informace získáváme z databáze pomoci Entity Frameworku.
+Relevantní informace získáváme z databáze pomoci Entity Frameworku.
 
 Modul mimo katalog zobrazuje banner, kde můžou být reklamy nebo promo akce.
 
