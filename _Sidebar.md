@@ -11,3 +11,4 @@
 - [Implementace](https://github.com/alzatrainee/Pernicek/wiki/Implementace)
   * Catalog
     + [LoadMore](https://github.com/alzatrainee/Pernicek/wiki/Catalog-LoadMore)
+  * [Search](https://github.com/alzatrainee/Pernicek/wiki/Search-implementace)
