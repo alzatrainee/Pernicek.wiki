@@ -1,3 +1,3 @@
-Metoda `SearchString` dostane argument `SearchString`. Pak overujeme delku retezce. V pripade zachyceni chyby volame specificky controller pres `RedirectToAction`. V pripade uspokojeni pozadavku produkt hledame - zapisujeme nalezene produkty do `list`u. Pokud je seznam prazdny, opet volame specificky controller.
+Metoda `SearchString` dostane argument `SearchString`. Pak ověřujeme délku řetězce. V případě zachycení chyby voláme specifický controller přes `RedirectToAction`. V případě uspokojení požadavku produkt hledáme - zapisujeme nalezené produkty do `list`u. Pokud je seznam prázdný, opět voláme specifický controller.
 
-Variantu `SearchString` mame pro vsechny kategorie hledani - `Category`, `Product` a `Firm`.
+Variantu `SearchString` máme pro vsechny kategorie hledání - `Category`, `Product` a `Firm`.
